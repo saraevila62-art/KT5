@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Машина Васи</title>
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+            background: lightblue;
+        }
+        .car {
+            position: absolute;
+            width: 200px;
+            height: 80px;
+            bottom: 100px;
+            left: -200px;
+            animation: move 4s forwards;
+        }
+        .body {
+            width: 200px;
+            height: 40px;
+            background: pink;
+            position: absolute;
+            bottom: 20px;
+            border-radius: 10px;
+        }
+        .top {
+            width: 90px;
+            height: 30px;
+            background: pink;
+            position: absolute;
+            bottom: 60px;
+            left: 50px;
+        }
+        .window {
+            width: 35px;
+            height: 20px;
+            background: lightgray;
+            position: absolute;
+            bottom: 65px;
+            left: 75px;
+        }
+        .wheel {
+            width: 35px;
+            height: 35px;
+            background: black;
+            border-radius: 50%;
+            position: absolute;
+            bottom: 0;
+        }
+        .wheel1 {
+            left: 25px;
+        }
+        .wheel2 {
+            right: 25px;
+        }
+        .text {
+            position: absolute;
+            bottom: 30px;
+            left: 65px;
+            color: white;
+            font-size: 14px;
+        }
+        @keyframes move {
+            from {
+                left: -200px;
+            }
+            to {
+                left: calc(100% - 250px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="car">
+        <div class="top"></div>
+        <div class="window"></div>
+        <div class="body"></div>
+        <div class="wheel wheel1"></div>
+        <div class="wheel wheel2"></div>
+        <div class="text">ВАСЯ</div>
+    </div>
+</body>
+</html>
